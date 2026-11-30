@@ -1,0 +1,8 @@
+{
+  "name": "hava-weather-site",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Persian weather, air quality and daily activity planner",
+  "scripts": { "start": "node dev-server.mjs", "test": "node --test tests/insights.test.mjs" }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "هَوا — همراه هوشمند روزهای تو",
+  "short_name": "هَوا",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f4",
+  "theme_color": "#28775e",
+  "description": "آب‌وهوا، کیفیت هوا، برنامه‌ریز فعالیت و همراه سفر",
+  "categories": ["weather", "travel", "lifestyle"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "حالت سفر", "url": "./#travel" },
+    { "name": "نقشهٔ آب‌وهوا", "url": "./#map" }
+  ]
+}
